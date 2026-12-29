@@ -1,7 +1,5 @@
 # Hangman
 
-## Project Title & Overview
-
 Hangman is a browser-based word guessing game built with React and TypeScript. The game randomly selects a word, accepts guesses from the keyboard, reveals matched letters, and progressively draws a hangman for incorrect guesses.
 
 ## Key Features
