@@ -19,7 +19,8 @@ Hangman is a browser-based word guessing game built with React and TypeScript. T
 - TypeScript 5
 - Vite 6
 - Chakra UI 2
-- Emotion and Framer Motion
+- Emotion
+- Framer Motion
 - Axios
 - Lodash
 - ESLint
@@ -97,4 +98,4 @@ The repository uses a GitHub Actions workflow that deploys the Vite build output
 
 ## Production URL
 
-https://rajparsaniya.github.io/hangman
+https://rajparsaniya.github.io/hangman/
