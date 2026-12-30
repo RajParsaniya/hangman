@@ -22,7 +22,7 @@ Hangman is a browser-based word guessing game built with React and TypeScript. T
 - Chakra UI 2
 - Emotion
 - Framer Motion
-- Axios 1.22.0
+- Axios 1
 - Lodash 4
 - ESLint 10
 - CSS
