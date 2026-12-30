@@ -1,5 +1,5 @@
 export const TITLE_TEXT: string = "Hangman";
-export const FOOTER_TEXT: string = "Design By Raj Parsaniya";
+export const FOOTER_TEXT: string = "Designed By Raj Parsaniya";
 
 export const START_BUTTON: string = "Start";
 export const REPLAY_BUTTON: string = "Replay";
@@ -14,4 +14,4 @@ export const LOSE_TOAST: string = "You lose the game";
 
 export const RANDOM_WORDS_API: string = "https://random-word-api.herokuapp.com/all";
 
-export const GITHUB_URL: string = "https://github.com/RajParsaniya";
+export const GITHUB_URL: string = "http://rajparsaniya.github.io";
