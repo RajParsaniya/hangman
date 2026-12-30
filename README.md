@@ -16,14 +16,15 @@ Hangman is a browser-based word guessing game built with React and TypeScript. T
 ## Tech Stack
 
 - React 18
+- React DOM 18
 - TypeScript 5
 - Vite 6
 - Chakra UI 2
 - Emotion
 - Framer Motion
-- Axios
-- Lodash
-- ESLint
+- Lodash 4
+- ESLint 10
+- CSS
 
 ## Folder / Project Structure
 
