@@ -26,7 +26,7 @@ Hangman is a browser-based word guessing game built with React and TypeScript. T
 - ESLint 10
 - CSS
 
-## Folder / Project Structure
+## Project Structure
 
 ```text
 .
@@ -34,7 +34,7 @@ Hangman is a browser-based word guessing game built with React and TypeScript. T
 │   └── workflows/
 │       └── deploy.yml
 ├── public/
-│   └── icon.svg
+│   └── *.svg
 ├── src/
 │   ├── components/
 │   │   ├── App.tsx
@@ -42,24 +42,57 @@ Hangman is a browser-based word guessing game built with React and TypeScript. T
 │   │   ├── Game.tsx
 │   │   ├── GameScore.tsx
 │   │   ├── Hangman.tsx
-│   │   └── HangmanValues.tsx
+│   │   ├── HangmanValues.tsx
+│   │   └── index.ts
 │   ├── constants/
+│   │   └── index.ts
 │   ├── css/
+│   │   └── style.css
 │   ├── data/
 │   │   └── data.json
 │   ├── enums/
+│   │   ├── EMethod.ts
+│   │   └── index.ts
 │   ├── hooks/
+│   │   ├── index.ts
+│   │   ├── useApp.ts
+│   │   ├── useAxiosConfig.ts
+│   │   ├── useAxiosRequest.ts
+│   │   ├── useCore.ts
+│   │   ├── useDefaultValues.ts
+│   │   ├── useFetchWords.ts
+│   │   ├── useKeyBinding.ts
+│   │   ├── useToast.ts
+│   │   └── useToastValue.ts
 │   ├── interfaces/
+│   │   ├── IHangman.ts
+│   │   └── index.ts
 │   ├── theme/
+│   │   ├── button.ts
+│   │   ├── color.ts
+│   │   ├── index.ts
+│   │   ├── link.ts
+│   │   ├── progress.ts
+│   │   └── text.ts
 │   ├── type/
+│   │   └── index.ts
 │   ├── utils/
+│   │   ├── ArrayUtils.ts
+│   │   ├── index.ts
+│   │   ├── ObjectUtils.ts
+│   │   └── StringUtils.ts
 │   └── index.tsx
+├── .eslintrc.cjs
+├── .gitignore
+├── .prettierrc
 ├── index.html
+├── LICENSE
 ├── package.json
 ├── package-lock.json
+├── README.md
 ├── tsconfig.json
-├── vite.config.ts
-└── LICENSE
+├── tsconfig.node.json
+└── vite.config.ts
 ```
 
 ## Prerequisites
@@ -67,7 +100,7 @@ Hangman is a browser-based word guessing game built with React and TypeScript. T
 - Node.js 20
 - npm
 
-## Local Installation & Setup
+## Local Installation
 
 Run these commands from the repository root:
 
@@ -82,7 +115,7 @@ Vite starts the local development server and prints the local address in the ter
 
 No environment variables are required or referenced by this project.
 
-## Available Scripts / Usage
+## Available Scripts
 
 | Command | Purpose |
 | --- | --- |
