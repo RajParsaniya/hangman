@@ -26,7 +26,7 @@ Hangman is a browser-based word guessing game built with React and TypeScript. T
 - ESLint 10
 - CSS
 
-## Folder / Project Structure
+## Project Structure
 
 ```text
 .
@@ -100,7 +100,7 @@ Hangman is a browser-based word guessing game built with React and TypeScript. T
 - Node.js 20
 - npm
 
-## Local Installation & Setup
+## Local Installation
 
 Run these commands from the repository root:
 
@@ -115,7 +115,7 @@ Vite starts the local development server and prints the local address in the ter
 
 No environment variables are required or referenced by this project.
 
-## Available Scripts / Usage
+## Available Scripts
 
 | Command | Purpose |
 | --- | --- |
